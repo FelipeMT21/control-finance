@@ -12,6 +12,7 @@ import { ButtonComponent } from '@app/components/button/button.component';
 import { CalendarViewComponent } from '@app/components/calendar-view/calendar-view.component';
 import { Router } from '@angular/router';
 import { AuthService } from '@app/services/auth.service';
+import { AiChatComponent } from '@app/components/ai-chat/ai-chat.component';
 
 type BatchActionType = 'delete' | 'edit' | 'pay';
 type BatchScope = 'single' | 'all' | 'future' | 'past';
@@ -25,7 +26,7 @@ interface PendingAction {
 @Component({
   selector: 'app-dashboard',
   standalone: true,
-  imports: [CommonModule, ReactiveFormsModule, ChartComponent, ButtonComponent, CalendarViewComponent],
+  imports: [CommonModule, ReactiveFormsModule, ChartComponent, ButtonComponent, CalendarViewComponent, AiChatComponent],
   templateUrl: './dashboard.component.html'
 })
 export class DashboardComponent {
